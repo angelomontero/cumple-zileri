@@ -108,6 +108,16 @@ function makeHeart(){
   setTimeout(()=>el.remove(),9500);
 }
 setInterval(makeHeart,1250);
+btn.addEventListener('click', () => {
+  if (document.getElementById('musicFrame')) return;
+
+  const music = document.createElement('iframe');
+  music.id = 'musicFrame';
+  music.src = 'https://www.youtube.com/embed/PYucblXQ2o4?autoplay=1&loop=1&playlist=PYucblXQ2o4';
+  music.allow = 'autoplay; encrypted-media';
+  music.style.cssText = 'position:fixed;width:1px;height:1px;opacity:0;bottom:0;left:0;';
+  document.body.appendChild(music);
+});
 </script>
 </body>
 </html>
