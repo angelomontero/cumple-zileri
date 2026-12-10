@@ -113,9 +113,12 @@ btn.addEventListener('click', () => {
 
   const music = document.createElement('iframe');
   music.id = 'musicFrame';
-  music.src = 'https://www.youtube.com/embed/PYucblXQ2o4?autoplay=1&loop=1&playlist=PYucblXQ2o4';
-  music.allow = 'autoplay; encrypted-media';
-  music.style.cssText = 'position:fixed;width:1px;height:1px;opacity:0;bottom:0;left:0;';
+  music.src = 'https://open.spotify.com/embed/track/66hsDAeYb88d42G7dIDBwF?utm_source=generator';
+  music.width = '100%';
+  music.height = '152';
+  music.style.cssText = 'position:fixed;bottom:12px;left:4%;width:92%;border:0;border-radius:12px;z-index:9999;';
+  music.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+  music.loading = 'lazy';
   document.body.appendChild(music);
 });
 </script>
