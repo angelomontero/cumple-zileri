@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8dce8">
+<title>Feliz cumpleaños, Zileri ♡</title>
+<style>
+:root{--pink:#f4b9ce;--rose:#d8759c;--deep:#874b68;--cream:#fff9fb;--ink:#654555}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),linear-gradient(145deg,#fff7fa,#fbe3ec 55%,#f8d5e3);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:280px;height:280px;border-radius:50%;filter:blur(3px);opacity:.32;z-index:-1}
+body:before{background:#f4b9ce;top:-100px;left:-100px}
+body:after{background:#e8b4d0;bottom:-120px;right:-90px}
+main{width:min(760px,92vw);margin:0 auto;padding:42px 0 55px}
+.topline{text-align:center;letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:#b46b89}
+.card{position:relative;background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:clamp(24px,6vw,54px);box-shadow:0 18px 55px rgba(165,93,124,.14);text-align:center;backdrop-filter:blur(8px)}
+.small-heart{font-size:24px;color:#d8759c}
+h1{font-size:clamp(38px,8vw,66px);line-height:1.04;margin:16px 0 10px;color:#a9567b;font-weight:normal}
+.subtitle{font-size:17px;line-height:1.7;color:#91677a;margin:0 auto;max-width:490px}
+.flower{font-size:30px;margin:18px 0}
+button{border:0;border-radius:999px;padding:15px 27px;background:linear-gradient(135deg,#e99fbd,#cf7098);color:white;font: bold 14px Arial,sans-serif;letter-spacing:.04em;box-shadow:0 8px 20px #d98eae55;cursor:pointer;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-2px);box-shadow:0 12px 25px #d98eae77}
+#openBtn{margin-top:24px}
+.letter{display:none;text-align:left;margin-top:30px;padding:clamp(20px,5vw,38px);background:#fffafd;border:1px solid #f5d9e4;border-radius:20px;animation:appear .8s ease both}
+.letter.show{display:block}
+.letter h2{text-align:center;color:#b45d83;font-weight:normal;font-size:29px;margin:0 0 24px}
+.letter p{font-size:17px;line-height:1.9;margin:0 0 17px;white-space:pre-line}
+.sign{text-align:right;color:#b45d83;font-style:italic;margin-top:25px!important}
+.footer{text-align:center;color:#a77b8e;font:12px Arial,sans-serif;margin-top:25px;letter-spacing:.08em}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.heart{position:absolute;bottom:-30px;color:#d8759c;opacity:0;animation:floatUp 7s linear forwards}
+@keyframes floatUp{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:.65}90%{opacity:.45}100%{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){main{padding-top:25px}.card{border-radius:22px}.letter p{font-size:16px}}
+@media print{body{background:white}.card{box-shadow:none}.hearts,button{display:none!important}.letter{display:block!important}}
+
+.gallery{margin:26px auto 0;padding:26px 0 4px;text-align:center}
+.gallery h2{font-weight:normal;color:#b45d83;font-size:27px;margin:0 0 20px}
+.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.photo-grid figure{margin:0;background:#fffafd;border:1px solid #f3d8e4;border-radius:18px;padding:9px;box-shadow:0 8px 24px #a65d7c16}
+.photo-grid img{display:block;width:100%;height:270px;object-fit:cover;border-radius:12px}
+.photo-grid figcaption{font-size:13px;color:#98677d;padding:10px 3px 3px}
+.video-wrap{max-width:340px;margin:22px auto 0;background:#fffafd;border:1px solid #f3d8e4;border-radius:18px;padding:12px}
+.video-wrap p{color:#a9567b;margin:4px 0 12px}
+.video-wrap video{display:block;width:100%;max-height:430px;object-fit:contain;border-radius:12px;background:#211923}
+@media(max-width:480px){.photo-grid img{height:210px}.gallery h2{font-size:24px}}
+
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<main>
+  <p class="topline">Un pequeño detalle para alguien especial</p>
+  <section class="card">
+    <div class="small-heart">♡</div>
+    <h1>Feliz cumpleaños,<br>Zileri</h1>
+    <p class="subtitle">Hoy merece ser un día bonito, lleno de tranquilidad, sonrisas y momentos que te hagan feliz.</p>
+    <div class="flower">🌷 ✨ 🌸</div>
+    <button id="openBtn" type="button">Abrir mi mensaje ♡</button>
+
+    <section class="gallery" aria-label="Fotos y recuerdo">
+      <h2>Un pequeño recuerdo para ti ♡</h2>
+      <div class="photo-grid">
+        <figure><img src="zileri-foto-1.jpeg" alt="Foto de Zileri junto a una ventana por la noche"><figcaption>Un momento bonito ✨</figcaption></figure>
+        <figure><img src="zileri-foto-2.jpeg" alt="Foto de Zileri en una entrada"><figcaption>Que nunca te falten motivos para sonreír 🌷</figcaption></figure>
+      </div>
+      <div class="video-wrap">
+        <p>Y un recuerdo más… ♡</p>
+        <video controls playsinline preload="metadata" poster="zileri-foto-2.jpeg">
+          <source src="zileri-recuerdo.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+      </div>
+    </section>
+
+    <article class="letter" id="letter" aria-live="polite">
+      <h2>Para ti, Zileri</h2>
+      <p>Hola… sé que quizá no esperabas un mensaje mío, pero hoy es tu cumpleaños y no quería dejar pasar la oportunidad de escribirte.</p>
+      <p>Aunque ya no formemos parte de la vida del otro como antes, este día siempre me recuerda que fuiste y en muchos sentidos sigues siendo una persona muy importante para mí.</p>
+      <p>Si algún día necesitas hablar, aquí estaré para ti, aunque sea solo como amigo. Sabes mi número y lo que sea que necesites, cuentas conmigo. Te echo de menos y, aunque no estés a mi lado, espero que seas feliz con la persona que elijas. Mientras tanto cuídate y cumple todos tus sueños y metas.</p>
+      <p>Feliz cumpleaños.<br>Gracias por haber sido parte de mi historia y por permitirme ser parte de la tuya.</p>
+      <p class="sign">Con cariño,<br>Angelo ♡</p>
+    </article>
+  </section>
+  <p class="footer">HECHO CON CARIÑO · ANGELO ♡</p>
+</main>
+<script>
+const btn=document.getElementById('openBtn');
+const letter=document.getElementById('letter');
+const hearts=document.getElementById('hearts');
+btn.addEventListener('click',()=>{
+  letter.classList.add('show');
+  btn.textContent='Un abrazo en este día ♡';
+  btn.disabled=true;
+  letter.scrollIntoView({behavior:'smooth',block:'nearest'});
+  for(let i=0;i<22;i++) setTimeout(makeHeart,i*100);
+});
+function makeHeart(){
+  const el=document.createElement('span');
+  el.className='heart';
+  el.textContent=Math.random()>.5?'♡':'♥';
+  el.style.left=(Math.random()*100)+'vw';
+  el.style.fontSize=(14+Math.random()*18)+'px';
+  el.style.animationDuration=(5+Math.random()*4)+'s';
+  hearts.appendChild(el);
+  setTimeout(()=>el.remove(),9500);
+}
+setInterval(makeHeart,1250);
+</script>
+</body>
+</html>
